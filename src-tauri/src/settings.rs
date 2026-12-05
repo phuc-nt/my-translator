@@ -122,7 +122,7 @@ impl Default for Settings {
             elevenlabs_api_key: String::new(),
             tts_enabled: false,
             tts_provider: "edge".to_string(),
-            tts_voice_id: "21m00Tcm4TlvDq8ikWAM".to_string(),
+            tts_voice_id: "WQP7cQUF5aAS6Axh5yaa".to_string(),
             tts_speed: 1.2,
             edge_tts_voice: "vi-VN-HoaiMyNeural".to_string(),
             edge_tts_speed: 50,
