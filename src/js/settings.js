@@ -21,7 +21,7 @@ const DEFAULT_SETTINGS = {
   elevenlabs_api_key: '',
   tts_enabled: false,
   tts_provider: 'edge',
-  tts_voice_id: '21m00Tcm4TlvDq8ikWAM',
+  tts_voice_id: 'WQP7cQUF5aAS6Axh5yaa',
   tts_speed: 1.2,
   edge_tts_voice: 'vi-VN-HoaiMyNeural',
   edge_tts_speed: 50,

@@ -862,7 +862,7 @@ class App {
 
         // TTS settings
         document.getElementById('input-elevenlabs-key').value = s.elevenlabs_api_key || '';
-        document.getElementById('select-tts-voice').value = s.tts_voice_id || '21m00Tcm4TlvDq8ikWAM';
+        document.getElementById('select-tts-voice').value = s.tts_voice_id || 'WQP7cQUF5aAS6Axh5yaa';
         // Edge TTS settings
         const edgeVoiceSelect = document.getElementById('select-edge-voice');
         if (edgeVoiceSelect) edgeVoiceSelect.value = s.edge_tts_voice || 'vi-VN-HoaiMyNeural';
@@ -1146,7 +1146,7 @@ class App {
         if (provider === 'elevenlabs') {
             tts.configure({
                 apiKey: settings.elevenlabs_api_key,
-                voiceId: settings.tts_voice_id || '21m00Tcm4TlvDq8ikWAM',
+                voiceId: settings.tts_voice_id || 'WQP7cQUF5aAS6Axh5yaa',
             });
         } else if (provider === 'google') {
             const voice = settings.google_tts_voice || 'vi-VN-Chirp3-HD-Aoede';
